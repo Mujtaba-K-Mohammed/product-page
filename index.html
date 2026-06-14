@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Page</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header class="navbar">
+      <div class="container nav-content">
+        <div class="logo">Shop<span>Plus</span></div>
+        <nav class="nav-links">
+          <a href="#">Home</a>
+          <a href="#">Shop</a>
+          <a href="#">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Product Section -->
+    <section class="product-section container">
+      <div class="product-gallery">
+        <img id="mainImage" src="images/product1.jpg" class="main-image" />
+
+        <div class="thumbnails">
+          <img src="images/product1.jpg" class="thumb active-thumb" />
+          <img src="images/product2.jpg" class="thumb" />
+          <img src="images/product3.jpg" class="thumb" />
+          <img src="images/product4.jpg" class="thumb" />
+        </div>
+      </div>
+
+      <div class="product-details">
+        <h1>Wireless Headphones</h1>
+
+        <div class="rating">★★★★☆ (4.5)</div>
+
+        <p class="price">$50</p>
+
+        <div class="colors">
+          <p>Choose Color:</p>
+          <div class="color-options">
+            <span class="color-circle black active-color"></span>
+            <span class="color-circle red"></span>
+            <span class="color-circle blue"></span>
+          </div>
+        </div>
+
+        <div class="quantity">
+          <p>Quantity:</p>
+          <button id="minusBtn">−</button>
+          <span id="qty">1</span>
+          <button id="plusBtn">+</button>
+        </div>
+
+        <p class="total-price">Total: $<span id="total">50</span></p>
+
+        <button class="btn-primary add-cart">Add to Cart</button>
+      </div>
+    </section>
+
+    <!-- Tabs Section -->
+    <section class="tabs-section container">
+      <div class="tabs">
+        <button class="tab active-tab" data-tab="desc">Description</button>
+        <button class="tab" data-tab="reviews">Reviews</button>
+        <button class="tab" data-tab="specs">Specifications</button>
+      </div>
+
+      <div class="tab-content">
+        <div id="desc" class="content active-content">
+          <p>
+            These wireless headphones offer high-quality sound and long battery
+            life.
+          </p>
+        </div>
+
+        <div id="reviews" class="content">
+          <p>Customer Reviews will appear here.</p>
+        </div>
+
+        <div id="specs" class="content">
+          <p>Specifications: Bluetooth 5.0, 20h battery, Noise Cancellation.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Related Products -->
+    <section class="related container">
+      <h2>Related Products</h2>
+
+      <div class="related-grid">
+        <div class="related-card">
+          <img src="images/product2.jpg" />
+          <p>Headphones Pro</p>
+          <span>$60</span>
+        </div>
+
+        <div class="related-card">
+          <img src="images/product3.jpg" />
+          <p>Gaming Headset</p>
+          <span>$45</span>
+        </div>
+
+        <div class="related-card">
+          <img src="images/product4.jpg" />
+          <p>Noise Cancelling</p>
+          <span>$70</span>
+        </div>
+      </div>
+    </section>
+
+    <script src="index.js"></script>
+  </body>
+</html>
